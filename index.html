@@ -1,0 +1,50 @@
+<!doctype html><html lang="ko"><head>
+<!-- aio-track:start (올인원 자료 페이지 추적 v1 2026-12-08: GA4 G-D3Z0P8VQ6G + 메타 픽셀 + 홈페이지·라이브클래스·예약 링크 꼬리표) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D3Z0P8VQ6G"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){
+var PIXEL=true;
+var h=location.hostname,seg=location.pathname.split('/').filter(Boolean);
+var SITE=/allinoneedu\.net$/.test(h)?h.split('.')[0]:(/github\.io$/.test(h)&&seg.length?seg[0]:h.split('.')[0]);
+SITE=(SITE||'site').toLowerCase().replace(/[^a-z0-9]+/g,'_');
+var TEACH=/^(areum|decision|goeun|hyuncheol|jasmine|kyunghee|pentakill|saerom|seokhoon|sujung|yongsik|yunju)$/.test(SITE);
+var pp=seg.slice(/github\.io$/.test(h)?1:0).join('_').replace(/\.html?$/,'');
+var PAGE=(pp||'home').toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,40);
+var q=new URLSearchParams(location.search),IN='direct';
+try{if(q.get('utm_source')){sessionStorage.setItem('aio_in',q.get('utm_source'));}IN=sessionStorage.getItem('aio_in')||'';}catch(e){IN=q.get('utm_source')||'';}
+if(!IN){try{var rh=document.referrer?new URL(document.referrer).hostname:'';IN=!rh?'direct':(/allinoneedu\.net$/.test(rh)?'internal':'ref_'+rh.replace(/^www\./,'').split('.')[0]);}catch(e){IN='direct';}}
+IN=IN.toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,30);
+gtag('js',new Date());gtag('config','G-D3Z0P8VQ6G',{site:SITE,page_key:PAGE});
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2283027713094000');fbq('track','PageView');}
+function camp(u){var x=u.hostname+u.pathname;
+if(/jungsi/.test(x))return 'jungsi3_2027';if(/focus40|care|managed/.test(x))return 'care_2027';if(/decision/.test(x))return 'decision_2027';
+if(/consult/.test(x))return 'consult';if(/whattime/.test(x))return 'consult';if(/liveklass/.test(x))return 'ebook_free';return 'lead_'+SITE;}
+function target(u){var x=u.hostname;return /^(www\.)?allinoneedu\.net$/.test(x)||/liveklass\.com$/.test(x)||/whattime\.co\.kr$/.test(x);}
+function deco(a){try{var u=new URL(a.getAttribute('href'),location.href);if(!/^https?:$/.test(u.protocol)||!target(u))return;
+if(!u.searchParams.get('utm_source')){u.searchParams.set('utm_source',SITE);u.searchParams.set('utm_medium',TEACH?'teacher_page':'lead_page');u.searchParams.set('utm_campaign',camp(u));}
+if(!u.searchParams.get('utm_content'))u.searchParams.set('utm_content',PAGE+'__'+IN);a.href=u.toString();}catch(e){}}
+function all(){var L=document.querySelectorAll('a[href]');for(var i=0;i<L.length;i++)deco(L[i]);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null;if(!a)return;deco(a);
+try{var u=new URL(a.href,location.href),x=u.hostname+u.pathname,t='other';
+if(/\.pdf$/i.test(u.pathname)||a.hasAttribute('download'))t='pdf';else if(/kakao/.test(u.hostname))t='kakao';
+else if(/whattime|consult/.test(x))t='consult';else if(/jungsi|focus40|care|decision|payment/.test(x)&&/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='program';
+else if(/liveklass/.test(u.hostname))t='liveklass';else if(/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='homepage';else if(/allinoneedu\.net$/.test(u.hostname))t='other_page';
+if(t==='other'&&u.hostname===location.hostname)return;
+gtag('event','cta_click',{cta_type:t,site:SITE,page_key:PAGE,link_domain:u.hostname,link_url:u.origin+u.pathname,link_text:(a.innerText||'').trim().slice(0,60),in_source:IN});
+if(PIXEL&&window.fbq){if(t==='pdf')fbq('track','Lead',{content_name:SITE+'_'+PAGE});else if(t==='kakao')fbq('trackCustom','KakaoChannelAdd',{site:SITE});else if(t==='consult'||t==='program')fbq('trackCustom','ConsultationCTA',{site:SITE,cta:t});}}catch(e){}},true);
+})();
+</script>
+<!-- aio-track:end -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>올인원 디자인 레퍼런스 | 올인원 디자인 레퍼런스</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="assets/site.css"><link rel="icon" href="assets/logo.png"></head><body><div class="wrap">
+<header class="top"><a href="index.html"><img src="assets/logo.png" alt="올인원에듀"></a><nav><a href="index.html#boards">보드</a><a href="index.html#wall">전체 레퍼런스</a></nav></header>
+<h1>올인원 디자인 레퍼런스</h1><p class="lead">홈페이지와 상세페이지를 만들 때 보는 최신 레퍼런스 모음입니다. 곳마다 PC·모바일 첫 화면을 직접 캡처하고, 가져올 것과 버릴 것, 우리 페이지에 넣을 자리를 적었습니다. 보드 1개 · 레퍼런스 11곳 · 마지막 업데이트 2026-12-13</p>
+<h2 id="boards">보드 <small>최신순</small></h2><ul class="boards"><li><a href="boards/2026-12-13-home/index.html"><time>2026-12-13</time><div><h3>홈페이지 개편 레퍼런스</h3><p>교육·상담 서비스, 국내 서비스, 디자인 갤러리 최신작 11곳에서 학부모가 믿고 상담을 누르게 만드는 첫 화면 구성을 찾았습니다.</p></div><div class="meta">11곳<br><span class="pick">추천 상담 매칭형</span></div></a></li></ul>
+<h2 id="wall">전체 레퍼런스 <small>11곳</small></h2><div class="tools"><input id="q" type="search" placeholder="찾기: 상담, 첫 화면, 신뢰, 모바일…" aria-label="레퍼런스 찾기"><button class="chip" aria-pressed="true" data-g="">전체</button><button class="chip" aria-pressed="false" data-g="상담 매칭">상담 매칭</button><button class="chip" aria-pressed="false" data-g="교육">교육</button><button class="chip" aria-pressed="false" data-g="교육·학부모">교육·학부모</button><button class="chip" aria-pressed="false" data-g="전문 서비스 신뢰">전문 서비스 신뢰</button><button class="chip" aria-pressed="false" data-g="국내 단순함">국내 단순함</button><button class="chip" aria-pressed="false" data-g="국내 교육">국내 교육</button><button class="chip" aria-pressed="false" data-g="에디토리얼 모던">에디토리얼 모던</button><button class="chip" aria-pressed="false" data-g="신뢰·정보 밀도">신뢰·정보 밀도</button><button class="chip" aria-pressed="false" data-g="갤러리 최신">갤러리 최신</button></div><div class="wall" id="w"><a href="boards/2026-12-13-home/index.html#r01" data-g="상담 매칭" data-t="headway 상담 매칭형 첫 화면 첫 화면에 바로 &quot;어디 사세요 · 어떤 보험&quot; 두 칸 입력 → 맞는 상담사 찾기. 바로 아래 상담사 실제 사진 카드(이름·전문 분야·한 줄 소개) 상담 매칭"><img src="boards/2026-12-13-home/img/01_pc.jpg" alt="Headway" loading="lazy"><b>Headway</b><span>상담 매칭형 첫 화면 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r02" data-g="교육" data-t="brilliant 대상 나눠 시작하기 &quot;학습자예요 / 부모·교사예요&quot; 버튼 두 개로 첫 화면에서 대상을 나눔. 제목 아래 실제 학습 화면 카드들 교육"><img src="boards/2026-12-13-home/img/02_pc.jpg" alt="Brilliant" loading="lazy"><b>Brilliant</b><span>대상 나눠 시작하기 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r03" data-g="교육·학부모" data-t="outschool 학부모 대상 교육 제목 바로 아래 신뢰 띠: &quot;검증된 선생님 수천 명 · 4:1 수업 · 150만 가정&quot; 숫자 3개. 실제 아이 사진 교육·학부모"><img src="boards/2026-12-13-home/img/03_pc.jpg" alt="Outschool" loading="lazy"><b>Outschool</b><span>학부모 대상 교육 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r04" data-g="전문 서비스 신뢰" data-t="one medical 전문 서비스의 차분한 신뢰 큰 제목 하나 + 버튼 하나 + 실제 사람 사진. 아래에 현장 사진 3장이 가로로 전문 서비스 신뢰"><img src="boards/2026-12-13-home/img/04_pc.jpg" alt="One Medical" loading="lazy"><b>One Medical</b><span>전문 서비스의 차분한 신뢰 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r05" data-g="국내 단순함" data-t="토스 국내 단순함 화면 가득 실제 사람 사진 + 한 줄 큰 글자. 그 외에는 아무것도 없음 국내 단순함"><img src="boards/2026-12-13-home/img/05_pc.jpg" alt="토스" loading="lazy"><b>토스</b><span>국내 단순함 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r06" data-g="국내 교육" data-t="콴다 국내 교육 서비스 첫 화면에 바로 입력창(질문 쓰기) + 회색 칩 2개 &quot;교육 ai 1위 · 9500만+&quot; 국내 교육"><img src="boards/2026-12-13-home/img/06_pc.jpg" alt="콴다" loading="lazy"><b>콴다</b><span>국내 교육 서비스 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r07" data-g="에디토리얼 모던" data-t="linear 결과물을 첫 화면 그림으로 장식 그림 대신 실제 제품 화면을 첫 화면 아래에 크게. 글자는 짧게 에디토리얼 모던"><img src="boards/2026-12-13-home/img/07_pc.jpg" alt="Linear" loading="lazy"><b>Linear</b><span>결과물을 첫 화면 그림으로 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r08" data-g="신뢰·정보 밀도" data-t="stripe 신뢰·정보 밀도 첫 화면에 실시간으로 바뀌는 실제 숫자, 바로 아래 고객사 로고 줄 신뢰·정보 밀도"><img src="boards/2026-12-13-home/img/08_pc.jpg" alt="Stripe" loading="lazy"><b>Stripe</b><span>신뢰·정보 밀도 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r09" data-g="갤러리 최신" data-t="span (갤러리 최신) 요즘 에디토리얼 흐름 종이색(오프화이트) 배경 + 아주 가는 격자선 + 강조색 하나(노랑) 갤러리 최신"><img src="boards/2026-12-13-home/img/09_pc.jpg" alt="Span (갤러리 최신)" loading="lazy"><b>Span (갤러리 최신)</b><span>요즘 에디토리얼 흐름 · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r10" data-g="국내 교육" data-t="클래스101 국내 커머스형 (반면교사) 상단 검색창과 카테고리 칩 국내 교육"><img src="boards/2026-12-13-home/img/10_pc.jpg" alt="클래스101" loading="lazy"><b>클래스101</b><span>국내 커머스형 (반면교사) · 2026-12-13</span></a><a href="boards/2026-12-13-home/index.html#r11" data-g="갤러리 최신" data-t="zero (갤러리 최신) 요즘 유행 (반면교사) 짧고 굵은 제목 한 줄 갤러리 최신"><img src="boards/2026-12-13-home/img/11_pc.jpg" alt="Zero (갤러리 최신)" loading="lazy"><b>Zero (갤러리 최신)</b><span>요즘 유행 (반면교사) · 2026-12-13</span></a></div>
+<script>(function(){var q=document.getElementById('q'),g='',w=document.getElementById('w');function f(){var v=q.value.trim().toLowerCase();[].forEach.call(w.children,function(a){a.style.display=((!g||a.dataset.g===g)&&(!v||a.dataset.t.indexOf(v)>-1))?'':'none'})}q.addEventListener('input',f);[].forEach.call(document.querySelectorAll('.chip'),function(c){c.addEventListener('click',function(){g=c.dataset.g;[].forEach.call(document.querySelectorAll('.chip'),function(x){x.setAttribute('aria-pressed',x===c)});f()})})})();</script>
+<footer>올인원에듀 내부 디자인 참고 자료입니다. 화면 캡처의 권리는 각 사이트에 있으며, 원본 링크로 연결합니다. 검색 노출을 막아 두었습니다.</footer>
+</div></body></html>
