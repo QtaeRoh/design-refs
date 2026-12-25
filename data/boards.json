@@ -1,5 +1,154 @@
 [
  {
+  "slug": "2026-12-25-dashboard",
+  "date": "2026-12-25",
+  "theme": "대시보드",
+  "title": "대시보드 디자인 레퍼런스",
+  "brief": "숫자와 할 일을 한눈에 보는 대시보드를 위해 모은 레퍼런스입니다. 꾸밈이 곧 정보가 되는 곳을 골랐습니다.",
+  "directions": [
+   {
+    "name": "밝은 계기판",
+    "recommend": true,
+    "desc": "어두운 숫자 띠와 흰 카드. 분야마다 작은 그림을 하나씩 둡니다.",
+    "refs": "Meridian, Fathom, Abrar Karim"
+   },
+   {
+    "name": "어두운 관제판",
+    "recommend": false,
+    "desc": "어두운 바탕에 그래프를 가득 채웁니다.",
+    "refs": "Yuri Gokoryan, Remedy"
+   },
+   {
+    "name": "큰 숫자 신문형",
+    "recommend": false,
+    "desc": "중요한 숫자 하나를 신문 1면처럼 크게 싣습니다.",
+    "refs": "RAIL, Nick"
+   }
+  ],
+  "items": [
+   {
+    "no": 1,
+    "name": "Meridian 매출 화면 (Akanksha)",
+    "url": "https://selectedscreens.com/s/akanksha-saas-dashboards/",
+    "group": "밝은 계기판",
+    "why": "",
+    "facts": "",
+    "take": "숫자 카드마다 바로 아래 눈금 띠를 붙여, 목표까지 얼마나 왔는지 숫자를 읽기 전에 압니다.",
+    "skip": "화면 뒤의 풍경 그림, 아주 작은 글씨.",
+    "apply": "분야 버튼마다 대표 숫자와 작은 그림을 하나씩 넣습니다.",
+    "pc": "img/01_pc.jpg"
+   },
+   {
+    "no": 2,
+    "name": "Fathom 방문 분석",
+    "url": "https://app.usefathom.com/demo",
+    "group": "밝은 계기판",
+    "why": "",
+    "facts": "",
+    "take": "매일 보는 숫자 여섯 개를 어두운 띠 하나에 모아 아래 내용과 확실히 나눕니다.",
+    "skip": "보라색 면 그래프.",
+    "apply": "매일 보는 숫자를 어두운 띠 하나에 모읍니다.",
+    "pc": "img/02_pc.jpg"
+   },
+   {
+    "no": 3,
+    "name": "단계별 눈금 띠 (Abrar Karim)",
+    "url": "https://selectedscreens.com/s/abrar-chart-studies/",
+    "group": "그래프 요소",
+    "why": "",
+    "facts": "",
+    "take": "전체를 얇은 눈금으로 쪼개고 단계마다 색을 달리해, 어디서 많이 빠지는지 한 줄로 보입니다.",
+    "skip": "네 가지 색을 모두 쓰는 것.",
+    "apply": "신청 단계가 줄어드는 모습을 눈금으로 보여 줍니다. 같은 작업의 칸 쌓기 막대는 하루 건수를 셀 때 씁니다.",
+    "pc": "img/03_pc.jpg"
+   },
+   {
+    "no": 4,
+    "name": "자전거 운영판 (Yuri Gokoryan)",
+    "url": "https://selectedscreens.com/s/yuri-gokoryan-bike-share-operations-dashboard/",
+    "group": "그래프 요소",
+    "why": "",
+    "facts": "",
+    "take": "도넛을 점으로 그려 비율과 실제 개수를 같이 보여 줍니다.",
+    "skip": "다섯 가지 색 구분.",
+    "apply": "할 일 개수를 점으로 그리고 종류별로 나눕니다.",
+    "pc": "img/04_pc.jpg"
+   },
+   {
+    "no": 5,
+    "name": "전송 현황판 (Yuri Gokoryan)",
+    "url": "https://selectedscreens.com/s/yuri-gokoryan-webhook-dashboard/",
+    "group": "어두운 관제판",
+    "why": "",
+    "facts": "",
+    "take": "줄은 대상, 칸은 시간으로 놓고 실패한 칸만 다른 색으로 칠합니다.",
+    "skip": "형광 분홍, 영문 고정폭 글씨.",
+    "apply": "줄은 분야, 칸은 날짜로 놓고 문제가 있는 날만 색을 바꿉니다.",
+    "pc": "img/05_pc.jpg"
+   },
+   {
+    "no": 6,
+    "name": "Remedy 오늘 화면 (Nizam)",
+    "url": "https://selectedscreens.com/s/nizam-remedy-compliance-dashboard/",
+    "group": "어두운 관제판",
+    "why": "",
+    "facts": "",
+    "take": "가장 급한 일 하나를 큰 눈금 반원으로 보여 주고 나머지는 작게 둡니다.",
+    "skip": "남은 날을 세며 재촉하는 느낌.",
+    "apply": "오늘 올 것 가운데 얼마나 왔는지 눈금 반원으로 보여 줍니다.",
+    "pc": "img/06_pc.jpg"
+   },
+   {
+    "no": 7,
+    "name": "StockFlow 받을 돈 화면 (Tp Dapson)",
+    "url": "https://selectedscreens.com/s/tp-dapson-stockflow-collections/",
+    "group": "할 일 정리",
+    "why": "",
+    "facts": "",
+    "take": "목록을 급한 순서로 세우고, 줄마다 바로 할 행동 버튼을 붙입니다.",
+    "skip": "한 화면에 열 개가 넘는 표 칸.",
+    "apply": "먼저 볼 것을 급한 순서로 세우고 줄마다 행동 버튼을 둡니다.",
+    "pc": "img/07_pc.jpg"
+   },
+   {
+    "no": 8,
+    "name": "RAIL 숫자판",
+    "url": "https://save.design/element/4614c855-2f31-4f6e-a939-102a65ccb0db",
+    "group": "큰 숫자 신문형",
+    "why": "",
+    "facts": "",
+    "take": "숫자 하나를 화면 절반에 놓고 점 무늬로 존재감을 줍니다.",
+    "skip": "뜻 없는 점 무늬.",
+    "apply": "점 하나에 단위를 정해 숫자의 크기를 눈으로 느끼게 합니다.",
+    "pc": "img/08_pc.jpg"
+   },
+   {
+    "no": 9,
+    "name": "사고 시간 줄 (Nick)",
+    "url": "https://selectedscreens.com/s/nick-web-app-details/",
+    "group": "그래프 요소",
+    "why": "",
+    "facts": "",
+    "take": "문제가 언제 시작해 얼마나 이어졌는지 날짜 줄 위에 막대로 놓습니다.",
+    "skip": "열 줄이 넘는 세부 목록.",
+    "apply": "같은 일이 며칠째 이어지는지 줄에서 바로 보이게 합니다.",
+    "pc": "img/09_pc.jpg"
+   },
+   {
+    "no": 10,
+    "name": "터미널 훈련판",
+    "url": "https://save.design/element/07340ef4-147a-4f4e-9b08-652a0968a3a6",
+    "group": "따라 하지 않을 것",
+    "why": "",
+    "facts": "",
+    "take": "칸을 나누는 순서만 참고합니다.",
+    "skip": "초록 터미널 글씨. 멋있어 보여도 한글 보고를 매일 읽기에는 피곤합니다.",
+    "apply": "쓰지 않습니다.",
+    "pc": "img/10_pc.jpg"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-23-weekly-detail",
   "date": "2026-12-23",
   "theme": "상품 상세페이지",
